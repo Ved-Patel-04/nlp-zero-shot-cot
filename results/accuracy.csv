@@ -1,0 +1,13 @@
+model,dataset,condition,n,correct,accuracy_pct,unparseable_pct,reasoning_limit_pct,mean_reasoning_tokens
+Qwen/Qwen2.5-1.5B-Instruct,gsm8k,direct,150,13,8.666666666666668,0.0,0.0,0.0
+Qwen/Qwen2.5-1.5B-Instruct,gsm8k,cot,150,70,46.666666666666664,0.0,50.0,110.13333333333334
+Qwen/Qwen2.5-1.5B-Instruct,gsm8k,paraphrase,150,67,44.666666666666664,0.0,74.0,120.62666666666667
+Qwen/Qwen2.5-1.5B-Instruct,svamp,direct,150,76,50.66666666666667,0.0,0.0,0.0
+Qwen/Qwen2.5-1.5B-Instruct,svamp,cot,150,106,70.66666666666667,0.0,23.333333333333332,93.32
+Qwen/Qwen2.5-1.5B-Instruct,svamp,paraphrase,150,111,74.0,0.0,37.333333333333336,105.75333333333333
+Qwen/Qwen2.5-3B-Instruct,gsm8k,direct,150,28,18.666666666666668,0.0,0.0,0.0
+Qwen/Qwen2.5-3B-Instruct,gsm8k,cot,150,31,20.666666666666668,0.0,93.33333333333333,126.90666666666667
+Qwen/Qwen2.5-3B-Instruct,gsm8k,paraphrase,150,35,23.333333333333332,2.666666666666667,94.66666666666667,127.12666666666667
+Qwen/Qwen2.5-3B-Instruct,svamp,direct,150,90,60.0,0.0,0.0,0.0
+Qwen/Qwen2.5-3B-Instruct,svamp,cot,150,119,79.33333333333333,0.0,53.333333333333336,117.72
+Qwen/Qwen2.5-3B-Instruct,svamp,paraphrase,150,108,72.0,0.0,62.0,119.32666666666667
