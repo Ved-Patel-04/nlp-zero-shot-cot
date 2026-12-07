@@ -1,0 +1,13 @@
+model,dataset,baseline,comparison,n,delta_pp,ci_low,ci_high,improved,worsened
+Qwen/Qwen2.5-1.5B-Instruct,gsm8k,direct,cot,150,38.0,30.0,46.666666666666664,60,3
+Qwen/Qwen2.5-1.5B-Instruct,gsm8k,cot,paraphrase,150,-2.0,-10.666666666666668,6.666666666666667,21,24
+Qwen/Qwen2.5-1.5B-Instruct,gsm8k,direct,paraphrase,150,36.0,27.333333333333332,44.0,56,2
+Qwen/Qwen2.5-1.5B-Instruct,svamp,direct,cot,150,20.0,10.0,29.333333333333332,45,15
+Qwen/Qwen2.5-1.5B-Instruct,svamp,cot,paraphrase,150,3.3333333333333335,-3.3333333333333335,10.0,17,12
+Qwen/Qwen2.5-1.5B-Instruct,svamp,direct,paraphrase,150,23.333333333333332,14.666666666666666,31.333333333333336,41,6
+Qwen/Qwen2.5-3B-Instruct,gsm8k,direct,cot,150,2.0,-5.333333333333334,9.333333333333334,18,15
+Qwen/Qwen2.5-3B-Instruct,gsm8k,cot,paraphrase,150,2.666666666666667,-3.3333333333333335,8.666666666666666,13,9
+Qwen/Qwen2.5-3B-Instruct,gsm8k,direct,paraphrase,150,4.666666666666667,-2.666666666666667,11.333333333333332,18,11
+Qwen/Qwen2.5-3B-Instruct,svamp,direct,cot,150,19.333333333333332,11.333333333333332,27.333333333333332,37,8
+Qwen/Qwen2.5-3B-Instruct,svamp,cot,paraphrase,150,-7.333333333333333,-13.333333333333334,-1.3333333333333335,7,18
+Qwen/Qwen2.5-3B-Instruct,svamp,direct,paraphrase,150,12.0,2.666666666666667,20.68333333333332,33,15
